@@ -16,7 +16,8 @@
 
 ## Листинг программы
 
-`    import PySimpleGui as sg
+   
+    import PySimpleGui as sg
 
     def complete_equation(a,b,c):
         D = b ** 2 - 4 * a * c
@@ -100,7 +101,6 @@
            
     window.close()
 
-`
 
 
 
